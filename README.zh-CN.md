@@ -394,6 +394,20 @@ Wordless 建立在多个优秀项目之上，并保留其原始许可证与归�
 
 第三方组件不受 Wordless 自定义许可证重新授权；它们继续遵循各自仓库或随附文件中的许可证。
 
+## 赞助商
+
+<table>
+  <tr>
+    <td width="96" align="center" valign="middle">
+      <a href="https://newapi.20250230.xyz/"><img src="apps/web-client/src/icons/wordless-brand.svg" alt="Wordless 无言的说AI" width="72" /></a>
+    </td>
+    <td valign="middle">
+      <strong><a href="https://newapi.20250230.xyz/">Wordless 无言的说AI</a></strong><br />
+      一个平台接入 OpenAI、Claude、Google Gemini 等模型服务，支持 Image 2.6 生图，并聚合 DeepSeek、Kimi、GLM、Qwen 等国产模型。GPT 不降智模型低至标价 0.1 折；Claude 稳定高缓存分组低至 0.8 折；DeepSeek 官方渠道低至 0.3 折。
+    </td>
+  </tr>
+</table>
+
 ## 参与贡献
 
 欢迎通过 [Issues](https://github.com/Austin-Patrician/Wordless/issues) 提交可复现的问题、功能建议和文档反馈，也欢迎发起 Pull Request。提交代码前请运行与你改动范围对应的检查和测试，并避免提交密钥、个人数据、构建产物或工作区内容。

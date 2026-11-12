@@ -394,6 +394,20 @@ Wordless builds on excellent third-party projects and retains their original lic
 
 Third-party components are not relicensed under the Wordless custom license. They remain subject to the licenses in their own repositories or accompanying files.
 
+## Sponsor
+
+<table>
+  <tr>
+    <td width="96" align="center" valign="middle">
+      <a href="https://newapi.20250230.xyz/"><img src="apps/web-client/src/icons/wordless-brand.svg" alt="Wordless 无言的说AI" width="72" /></a>
+    </td>
+    <td valign="middle">
+      <strong><a href="https://newapi.20250230.xyz/">Wordless 无言的说AI</a></strong><br />
+      One platform for models and services from OpenAI, Claude, and Google Gemini, Image 2.6 image generation, and leading Chinese providers including DeepSeek, Kimi, GLM, and Qwen. Unrestricted GPT models are available from 0.1x list price; Claude stable, high-cache groups from 0.8x; and DeepSeek through official channels from 0.3x.
+    </td>
+  </tr>
+</table>
+
 ## Contributing
 
 Reproducible bug reports, feature proposals, documentation feedback, and pull requests are welcome through [GitHub Issues](https://github.com/Austin-Patrician/Wordless/issues). Run checks and tests appropriate to your change before submitting, and never commit credentials, personal data, build artifacts, or workspace content.
